@@ -1,0 +1,634 @@
+{
+  "products": {
+    "10266797474111": {
+      "id": 10266797474111,
+      "title": "Classic White Chocolate Liposoluble Wax (800g)",
+      "price": "799.00",
+      "compareAtPrice": "1550.00",
+      "onSale": true,
+      "description": "OUR WAX IS FOR YOU: Experience gentle and effective hair removal with Richelon White Chocolate Classic Wax . Its smooth, creamy formula spreads easily, removes even short hair, and helps keep skin soft and nourished. Perfect for arms, legs, and body waxing, it delivers a comfortable waxing experience with silky-smooth results.",
+      "features": [],
+      "link": "https://richelon.in/products/white-chocolate-classic-liposoluble-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/Richelon_website_products_2.png?v=1772701316",
+      "vendor": "Richelon",
+      "productType": "Liposoluble Wax",
+      "lastScraped": 1775482500048
+    },
+    "10264540578111": {
+      "id": 10264540578111,
+      "title": "Richelon Liposoluble Wax Heater",
+      "price": "2062.50",
+      "compareAtPrice": "3750.00",
+      "onSale": true,
+      "description": "Designed for fast and even heating, this heater fits wax tins perfectly to ensure smooth melting without overheating. It maintains optimal temperature for safe handling and effortless application.",
+      "features": [
+        "HEATER",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/richelon-liposoluble-wax-heater",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/Richelon_website_products_3.png?v=1772701529",
+      "vendor": "Richelon",
+      "productType": "WAX HEATER",
+      "lastScraped": 1775482500050
+    },
+    "10195886735679": {
+      "id": 10195886735679,
+      "title": "Star Dust Liposoluble Wax (Limited Edition) (800g)",
+      "price": "1200.00",
+      "compareAtPrice": "1600.00",
+      "onSale": true,
+      "description": "OUR WAX IS FOR YOU: This limited-edition wax is formulated to enhance glow, comfort, and softness with a touch of festive luxury Richelon wax is crafted using clean, skin-friendly ingredients to ensure comfort and minimal irritation Waxing helps reduce hair growth over time while removing excess oil and impurities from pores, improving skin texture and tone Star Dust Wax is versatile and effective for various hair types and body areas Our soothing formulation helps calm the skin and supports reduced redness post-waxing, leaving skin soft, smooth, and glowing",
+      "features": [
+        "liposoluble",
+        "natural ingredients",
+        "safe wax",
+        "sensitive skin",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/star-dust-liposoluble-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/9.png?v=1772184740",
+      "vendor": "Richelon",
+      "productType": "",
+      "lastScraped": 1775482500050
+    },
+    "10140719743295": {
+      "id": 10140719743295,
+      "title": "Kesar Chandan Liposoluble Cartridge Wax (100g)",
+      "price": "300.00",
+      "compareAtPrice": null,
+      "onSale": false,
+      "description": "BUY 2 CARTRIDGE WAX &amp; GET1 FREE ADD 3 CARTRIDGE WAX IN CART TO GET 3RD WAX FREE FOR A QUICK &amp; CONVENIENT WAX EXPEREINCE - Kesar and Chandan helps to enhance the skin's complexion and promote a radiant glow - Suitable for individuals with sensitive skin or those prone to redness and inflammation after waxing OUR WAX IS FOR YOU: 1. Richelon has a wide range of cartridge Wax for different skin types . 2. It reduces the need of a spatula and ensure no external surface touch or tampering of the product. This makes the Cartridge wax the safest product for waxing needs. 3. Cartridge wax is for one time use only",
+      "features": [
+        "liposoluble",
+        "natural ingredients",
+        "safe wax",
+        "sensitive skin",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/kesar-chandan-liposoluble-cartridge-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/21.png?v=1772422750",
+      "vendor": "Richelon",
+      "productType": "Cartridge Wax",
+      "lastScraped": 1775482500051
+    },
+    "10032130588991": {
+      "id": 10032130588991,
+      "title": "Charcoal Liposoluble Cartridge Wax (100g)",
+      "price": "300.00",
+      "compareAtPrice": null,
+      "onSale": false,
+      "description": "BUY 2 CARTRIDGE WAX &amp; 1 FREE ADD 3 CARTRIDGE WAX IN CART TO GET 3RD WAX FREE OUR WAX IS FOR YOU: 1. This Wax is for ALL SKIN TYPES 2. Richelon wax has been crafted by blending clean natural ingredients and pure natural oil extracts and antioxidants . 2. Waxing reduces hair growth, it reduces excessive oil and dirt from the pores that enhances and improves skin tone. 3. Richelon wax is versatile and can be used for various types of hair growth. 4. Our Wax helps calm your skin, and our anti-inflammatory usage of ingredients help with redness that arises post waxing.",
+      "features": [
+        "liposoluble",
+        "natural ingredients",
+        "safe wax",
+        "sensitive skin",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/charcoal-cartridge-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/Richelon_website_products_231cc2ee-2e1c-4e4b-ad65-01a4e0426866.png?v=1772423007",
+      "vendor": "Richelon",
+      "productType": "Cartridge Wax",
+      "lastScraped": 1775482500051
+    },
+    "10032061546815": {
+      "id": 10032061546815,
+      "title": "Sparkling Amber Brazilian Cube Wax (400g)",
+      "price": "675.00",
+      "compareAtPrice": "900.00",
+      "onSale": true,
+      "description": "WITH DETOXIFYING PROPERTIES : - This unique wax is formulated with transparent gold which is crafted from 100% natural active ingredients and oils - It effectively slows down hair growth and de-tans your skin. OUR WAX IS FOR YOU: 1. Richelon Brazilian Wax has been crafted by blending clean natural ingredients and pure natural oil extracts and antioxidants . 2. Brazilian film wax is known for its gentle formulation, making it suitable for sensitive areas like the bikini line, underarms, and face. 3. It adheres well to the hair rather than the skin, ensuring efficient removal of hair from the root with minimal discomfort. 4. The thin film created by Brazilian film wax allows for a quicker drying time.",
+      "features": [],
+      "link": "https://richelon.in/products/sparkling-amber-brazilian-cube-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/Sparkling_Amber.png?v=1767960007",
+      "vendor": "Richelon",
+      "productType": "Brazilian Cube Wax",
+      "lastScraped": 1775482500051
+    },
+    "9736720449855": {
+      "id": 9736720449855,
+      "title": "Dazzle Grapefruit & Orange Rubber Masks (120g)",
+      "price": "350.00",
+      "compareAtPrice": null,
+      "onSale": false,
+      "description": "BUY 2 RUBBER MASK GET 1 FREE Dazzle Rubble Mask comes with Brightening and Lightening properties. Grapefruit is rich in flavonoids and beta carotene that help in reduction of melanin and reduces UV exposure and pollution damage. Orange a favourite for good skin radiance boosting, naturally exfoliating skin it reduces dullness fades dark spots making the skin feel smooth and plump. OUR RUBBER MASKS IS FOR YOU: 1. Rubber masks create a barrier on the skin, preventing moisture loss during the application process 2. The occlusive nature of rubber masks promotes better absorption of active ingredients into the skin 3. The rubberized texture has a calming effect on the skin, making rubber masks suitable for sensitive or irritated skin types. HOW TO USE IT: 1. Cleanse your face with a gentle cleanser. 2. Mix the Gel and Powder forming a smooth paste. 3. Apply the mask evenly on the face and neck before it starts to set. 4. Ensure eyes and lips are closed before application. 5. Leave the mask undisturbed for 15 to 20 mins or till it is dry. 6. Pull the mask starting from the neck to face. 7. Rinse with water and pat dry gently with a towel.",
+      "features": [
+        "brightening",
+        "lightening",
+        "natural ingredients",
+        "oily skin",
+        "peel off mask",
+        "peel off wax"
+      ],
+      "link": "https://richelon.in/products/dazzle-grapefruit-orange-rubber-masks",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/27_c6436695-3f00-4039-8681-fc0d7ede53a7.png?v=1772423665",
+      "vendor": "Richelon",
+      "productType": "Rubber Mask",
+      "lastScraped": 1775482500052
+    },
+    "9736716845375": {
+      "id": 9736716845375,
+      "title": "Desire Acai Berry and Pomegranate Rubber Masks (120g)",
+      "price": "350.00",
+      "compareAtPrice": null,
+      "onSale": false,
+      "description": "BUY 2 RUBBER MASK GET 1 FREE Desire Rubber Mask comes with Anti-Aging properties. Acai berry is a warrior in the anti-aging crusade with an abundance of Vitamin A B C &amp; E as well as minerals, acai berry extracts help revive skin , heal damaged skin cells and restore moisture. Pomegranate is high in polyphenols that help breakdown collagen promoting cell growth. OUR RUBBER MASKS IS FOR YOU: 1. Rubber masks create a barrier on the skin, preventing moisture loss during the application process 2. The occlusive nature of rubber masks promotes better absorption of active ingredients into the skin 3. The rubberized texture has a calming effect on the skin, making rubber masks suitable for sensitive or irritated skin types. HOW TO USE IT: 1. Cleanse your face with a gentle cleanser. 2. Mix the Gel and Powder forming a smooth paste. 3. Apply the mask evenly on the face and neck before it starts to set. 4. Ensure eyes and lips are closed before application. 5. Leave the mask undisturbed for 15 to 20 mins or till it is dry. 6. Pull the mask starting from the neck to face. 7. Rinse with water and pat dry gently with a towel.",
+      "features": [
+        "anti-aging",
+        "collagen",
+        "natural ingredients",
+        "peel off mask",
+        "sensitive skin",
+        "wrinkle"
+      ],
+      "link": "https://richelon.in/products/desire-acai-berry-and-pomegranate-rubber-masks",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/26_2aceeb04-5457-4de5-af8a-418ec237f311.png?v=1772423852",
+      "vendor": "Richelon",
+      "productType": "Rubber Mask",
+      "lastScraped": 1775482500052
+    },
+    "9732848058687": {
+      "id": 9732848058687,
+      "title": "Divine Kiwi & Honey Rubber Masks (120g)",
+      "price": "350.00",
+      "compareAtPrice": null,
+      "onSale": false,
+      "description": "BUY 2 RUBBER MASK GET 1 FREE Divine Rubber Mask is for Oily and Acne prone skin type. Kiwi is a Superfood with very high Vitamin C &amp; E, this wonder fruit has skin benefitting antioxidants. Honey is a centuries old golden elixir for skin, its acidic pH balance encourages the blood to release oxygen making your skin glow. OUR RUBBER MASKS IS FOR YOU: 1. Rubber masks create a barrier on the skin, preventing moisture loss during the application process 2. The occlusive nature of rubber masks promotes better absorption of active ingredients into the skin 3. The rubberized texture has a calming effect on the skin, making rubber masks suitable for sensitive or irritated skin types. HOW TO USE IT: 1. Cleanse your face with a gentle cleanser. 2. Mix the Gel and Powder forming a smooth paste. 3. Apply the mask evenly on the face and neck before it starts to set. 4. Ensure eyes and lips are closed before application. 5. Leave the mask undisturbed for 15 to 20 mins or till it is dry. 6. Pull the mask starting from the neck to face. 7. Rinse with water and pat dry gently with a towel.",
+      "features": [
+        "Acne prone",
+        "face mask",
+        "kiwi mask",
+        "oily skin",
+        "peel off mask",
+        "rubber mask"
+      ],
+      "link": "https://richelon.in/products/divine-kiwi-honey-rubber-masks",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/25_23f0c13d-0c0c-40af-9120-63d55411899f.png?v=1772424074",
+      "vendor": "Richelon",
+      "productType": "Rubber Mask",
+      "lastScraped": 1775482500053
+    },
+    "9736773468479": {
+      "id": 9736773468479,
+      "title": "DeTan Face Pack (400g)",
+      "price": "875.00",
+      "compareAtPrice": "1250.00",
+      "onSale": true,
+      "description": "EFFECTIVE TAN REMOVAL: Experience the synergy of nature's bounty in our DeTan solution for a radiant, flawless complexion. It is meticulously formulated to gently and effectively diminish tan, revealing a brighter, more even skin tone. OUR TAN REMOVAL IS FOR YOU: Niacinamide – Brightens skin and strengthens the barrier Peppermint Oil – Refreshes, cools, and soothes sun-exposed skin Clove Flower Extract – Detoxifies and clears impurities HOW TO USE IT: STEP 1: Wipe the face well with wet cotton &amp; clean it well with a cleanser. STEP 2: Apply the desired quantity of Richelon tan removal pack all over the face &amp; leave it for 10-15 minutes. STEP 3: Gently massage with circular movement &amp; remove pack with wet cotton.",
+      "features": [],
+      "link": "https://richelon.in/products/detan-face-pack",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/28_395982c3-24d6-47b0-a9cd-df0f86923efa.png?v=1772423339",
+      "vendor": "Richelon",
+      "productType": "Tan Removal Pack",
+      "lastScraped": 1775482500054
+    },
+    "9736775172415": {
+      "id": 9736775172415,
+      "title": "Kansa wand (90g)",
+      "price": "1750.00",
+      "compareAtPrice": "2500.00",
+      "onSale": true,
+      "description": "THERAPEUTIC SKINCARE: The Kansa Wand, a traditional Ayurvedic tool made from bronze and copper, offers therapeutic skin care benefits. It stimulates circulation, reduces facial tension, and promotes a natural glow, aiding lymphatic drainage and boosting collagen for a firmer, youthful look. Enhance your skincare routine with this gentle massage tool for holistic wellness, relaxation, and rejuvenation. OUR KANSA WAND IS FOR YOU: 1. Stimulates Circulation: Enhances blood flow and oxygenation to the skin, promoting a healthy glow. 2. Reduces Tension: Relieves facial and muscle tension through gentle massage, aiding relaxation. 3. Detoxifies Skin: Assists in lymphatic drainage, helping to remove toxins and reduce puffiness. 4. Improves Skin Tone: Regular use can even out skin tone and texture for a smoother appearance. 5. Enhances Product Absorption: Boosts absorption of skincare products, maximizing their effectiveness. MASSAGE TECHNIQUE Forehead: Begin at the center of your forehead, near the hairline. Use gentle, circular motions moving outward toward the temples. Repeat several times. Under Eyes: Use the rounded tip of the wand to gently roll and massage under the eyes, from the inner corner to the outer corner. Be delicate in this area. Cheeks: Start from the nose and move outward toward the ears, following the cheekbones. Repeat several times. Jawline and Chin: Move the wand in upward strokes along the jawline, from the chin to the ears. This helps lift and define the jawline. Neck: Finally, move the wand in upward strokes along the neck, from the collarbones to the jawline. This promotes lymphatic drainage and helps reduce puffiness.",
+      "features": [
+        "ayurveda",
+        "face massage",
+        "kansa massage",
+        "massage tool"
+      ],
+      "link": "https://richelon.in/products/kansa-wand",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/31.png?v=1767960665",
+      "vendor": "Richelon",
+      "productType": "Massage Tool",
+      "lastScraped": 1775482500054
+    },
+    "9736772288831": {
+      "id": 9736772288831,
+      "title": "Seashells Mani-Pedi Kit (1200g)",
+      "price": "1237.50",
+      "compareAtPrice": "1650.00",
+      "onSale": true,
+      "description": "LUXURIOUS MANICURE-PEDICURE: Elevate your mani-pedi ritual with the essence of the sea, bringing the rejuvenating power of the ocean to your fingertips and toes. Embrace marine elements as they soften, refresh, and replenish your skin, leaving your nails and cuticles adorned with a touch of seaside serenity. OUR MANI-PEDI IS FOR YOU: 1. Seaweed has detoxifying properties, assisting in removing impurities and promoting a refreshed complexion. 2. Marine extracts are often rich in essential nutrients that support skin health, providing a nourishing boost. 3. Sea salt acts as a natural exfoliant, helping to remove dead skin cells and promote a smoother texture for both nails and skin. 4. Vitamin E is a powerful antioxidant that helps protect the skin from free radicals, promoting a youthful appearance. HOW TO USE IT: Step 1. CLEANSER: Apply the foaming wash to cleanse hands and feet, lather, rinse and repeat if necessary. Step 2. DEAD SEA SALT: Start with clean, polish-free nails. Fill pedicure tub with warm water and add Dead Sea salt to it. Dip hands/feet into this water and let them soak for 2 to 5 minutes. This water will be naturally soften your calluses. Step 3. EXFOLIATING SCRUB: Apply scrub with fingertips on hands/feet and heels and massage gently for minimum 10-15 minutes. Rinse well and pat dry. Step 4. SOFTENING CREAM: Apply the cream and massage gently 5-10 minutes, is extremely effective in the control of dry skin and cracked heels. Step 5. REJUVENATING PACK: Massage into dry hands/feet for 5-10 minutes till the pack gets absorbed into the skin. It helps to remove tan from your hands &amp; feet, leave a skin and by enhancing blood circulation.",
+      "features": [
+        "manicure",
+        "nails",
+        "natural ingredients",
+        "pedicure",
+        "Seashell"
+      ],
+      "link": "https://richelon.in/products/seashells-mani-pedi",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/Richelon_website_products_1.png?v=1772423484",
+      "vendor": "Richelon",
+      "productType": "Manicure Pedicure",
+      "lastScraped": 1775482500054
+    },
+    "9736771076415": {
+      "id": 9736771076415,
+      "title": "Sparkling Pink Mani-Pedi Monodose (50g)",
+      "price": "200.00",
+      "compareAtPrice": null,
+      "onSale": false,
+      "description": "BUY 2 SPARKLING PINK GET 1 FREE LUXURIOUS MANICURE-PEDICURE: Indulge in our luxurious 5-Step Mani-Pedi treatment, featuring Sparkling Pink infused with delicate essence of rose extract. Experience a pampering journey that revitalizes and beautifies your hands and feet, leaving them feeling soft, refreshed, and irresistibly fragrant. OUR MANI-PEDI IS FOR YOU: 1. Coconut Diethanolamine and Aloe Vera Extrac t are known for their exceptional moisturizing properties, deeply hydrating the skin to combat dryness and restore suppleness. 2. Rose Extract contains vitamins and antioxidants that nourish the skin, promoting a healthy and radiant appearance. 3. Aloe Vera Extract has soothing properties that help alleviate any discomfort or irritation, providing relief to tired and overworked hands and feet. WHAT IS INCLUDED: 5-Step Mani-Pedi sachets HOW TO USE IT: Step 1. PURIFYING SOAK: Pour the contents of the Purifying Soak sachet into warm water, gently agitating with your hand to dissolve and blend thoroughly. The soak generates a soft foam in the water and releases the invigorating aromatic vapors of the aroma oil into the atmosphere. Step 2. CLEANSER: Apply the Cleanser directly to wet skin, massage for 5 minutes, Clean with the help of water. Step 3. EXFOLIATING SCRUB: Apply scrub with fingertips on hands/feet and heels, gently massage for minimum 10-15 minutes. Rinse well &amp; pat dry. Step 4. BRIGHTENING PACK: Apply the pack and massage gently 5-10 minutes till it penetrates properly into the skin. Step 5. NOURISHING CREAM: Massage into dry hands/feet for 5-10 minutes till the cream gets absorbed into the skin.",
+      "features": [
+        "natural ingredients"
+      ],
+      "link": "https://richelon.in/products/sparkling-pink-mani-pedi-kit",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/29_6a81b8bc-c317-42a1-a1bb-f00698f778a3.png?v=1772423506",
+      "vendor": "Richelon",
+      "productType": "Manicure Pedicure",
+      "lastScraped": 1775482500055
+    },
+    "9736765178175": {
+      "id": 9736765178175,
+      "title": "Theia Facialogy  (600g)",
+      "price": "1750.00",
+      "compareAtPrice": "3500.00",
+      "onSale": true,
+      "description": "PRO RADIANCE FACIAL KIT: Illuminate your skin with Theia Facialogy, a radiant blend featuring the brightening power of Vitamin C, enriched Papaya Nectar, and the skin-toning magic of Licorice extract. Unveil your natural glow with this potent trio, delivering a burst of freshness and radiance to your skincare routine. WHAT IS INCLUDED: Each 7-Step Facialogy includes 5 Mono-dose treatments HOW TO USE IT: Step 1. Cleanse your face with the CLEANSER . Step 2. Apply entire quantity of SCRUB on face and neck, avoiding eye contour area. Step 3. Spray the TONER on the face, tap into the skin till it absorbs. Avoid using eye area. Step 4. Take entire SERUM , massage in circular motion. Let it penetrate into skin and form a uniform layer. Step 5. Apply MASSAGE CREAM liberally, massage gently onto the face &amp; neck area for 10-12 minutes. Wipe off extra with damp cotton. Step 6. Mix MASK in a bowl with with water to make a smooth paste. Apply on face and neck for 15-20 minutes. It is advised to pull the mask from neck to face direction. Step 7. Take a small amount of SUNSCREEN , spread evenly over the face and neck.",
+      "features": [
+        "brightening",
+        "elasticity",
+        "face mask",
+        "facial",
+        "natural ingredients"
+      ],
+      "link": "https://richelon.in/products/theia-facialogy",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/22.png?v=1767960702",
+      "vendor": "Richelon",
+      "productType": "Facialogy",
+      "lastScraped": 1775482500056
+    },
+    "9736744042815": {
+      "id": 9736744042815,
+      "title": "Chloe Facialogy  (600g)",
+      "price": "2100.00",
+      "compareAtPrice": "3500.00",
+      "onSale": true,
+      "description": "PRO HYDRATION FACIAL KIT: Chloe Facialogy, meticulously crafted for sensitive skin, embraces the calming power of Amino Acid, soothing Hibiscus, and gentle Rose extract, providing a nurturing and harmonious skincare experience that delicately cares for and protects your sensitive complexion. WHAT IS INCLUDED: Each 7-Step Facialogy includes 5 Mono-dose treatments HOW TO USE IT: Step 1. Cleanse your face with the CLEANSER . Step 2. Apply entire quantity of SCRUB on face and neck, avoiding eye contour area. Step 3. Spray the TONER on the face, tap into the skin till it absorbs. Avoid using eye area. Step 4. Take entire SERUM , massage in circular motion. Let it penetrate into skin and form a uniform layer. Step 5. Apply MASSAGE CREAM liberally, massage gently onto the face &amp; neck area for 10-12 minutes. Wipe off extra with damp cotton. Step 6. Mix MASK in a bowl with with water to make a smooth paste. Apply on face and neck for 15-20 minutes. It is advised to pull the mask from neck to face direction. Step 7. Take a small amount of SUNSCREEN , spread evenly over the face and neck.",
+      "features": [
+        "facial",
+        "natural ingredients",
+        "oily skin",
+        "skincare"
+      ],
+      "link": "https://richelon.in/products/chloe-facialogy",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/23.png?v=1767960773",
+      "vendor": "Richelon",
+      "productType": "Facialogy",
+      "lastScraped": 1775482500056
+    },
+    "9736725102911": {
+      "id": 9736725102911,
+      "title": "Iris Facialogy Pro-Aging (600g)",
+      "price": "2100.00",
+      "compareAtPrice": "3500.00",
+      "onSale": true,
+      "description": "PRO AGEING FACIAL KIT: Iris Faciology's Pro Ageing blend, featuring collagen-boosting proteins, nutrient-rich yeast, and rejuvenating calendula extract, synergistically transforms your skincare routine, promoting elasticity and vitality for a radiant, youthful complexion. WHAT IS INCLUDED: Each 7-Step Facialogy includes 5 Mono-dose treatments HOW TO USE IT: Step 1. Cleanse your face with the CLEANSER . Step 2. Apply entire quantity of SCRUB on face and neck, avoiding eye contour area. Step 3. Spray the TONER on the face, tap into the skin till it absorbs. Avoid using eye area. Step 4. Take entire SERUM , massage in circular motion. Let it penetrate into skin and form a uniform layer. Step 5. Apply MASSAGE CREAM liberally, massage gently onto the face &amp; neck area for 10-12 minutes. Wipe off extra with damp cotton. Step 6. Mix MASK in a bowl with with water to make a smooth paste. Apply on face and neck for 15-20 minutes. It is advised to pull the mask from neck to face direction. Step 7. Take a small amount of SUNSCREEN , spread evenly over the face and neck.",
+      "features": [
+        "anti-aging",
+        "collagen",
+        "elasticity",
+        "facial",
+        "kansa massage",
+        "natural ingredients"
+      ],
+      "link": "https://richelon.in/products/iris-facialogy-kit",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/24.png?v=1767960818",
+      "vendor": "Richelon",
+      "productType": "Facialogy",
+      "lastScraped": 1775482500056
+    },
+    "9732844257599": {
+      "id": 9732844257599,
+      "title": "Lemon Post Wax Oil (250ml)",
+      "price": "630.00",
+      "compareAtPrice": "900.00",
+      "onSale": true,
+      "description": "FOR NATURAL GLOWING SKIN: - Lemon oil acts as a natural astringent, helping to tighten and tone the skin, reducing the appearance of pores - Lemon oil has a cooling effect on the skin, providing relief after waxing and helping to alleviate any discomfort. - Lemon oil has antimicrobial effects, contributing to a clean and germ-free environment on the skin, reducing the risk of post-waxing infections. OUR POST-OIL WAX IS FOR YOU: 1. Post-wax oils are often infused with moisturizing ingredients that hydrate the skin, helping to combat dryness and maintain a soft and supple texture. 2. The application of post-wax oil provides soothing relief to the skin, reducing any redness or irritation caused by the waxing process. 3. Antibacterial agents that protect the skin from potential infections, ensuring a clean and hygienic post-waxing experience. 4.Post-Oils include ingredients that enhance skin elasticity, ensuring that the skin remains firm and resilient after waxing.",
+      "features": [
+        "lemon oil",
+        "natural ingredients",
+        "Post-Wax",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/lemon-post-wax-oil",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/10_Lemon_Post_Wax_Oil.png?v=1767951693",
+      "vendor": "Richelon",
+      "productType": "Post-Wax Oil",
+      "lastScraped": 1775482500057
+    },
+    "9732842619199": {
+      "id": 9732842619199,
+      "title": "Orange Post-Wax Oil (250ml)",
+      "price": "630.00",
+      "compareAtPrice": "900.00",
+      "onSale": true,
+      "description": "FOR NATURAL GLOWING SKIN: - Orange oil is rich in Vitamin C, providing a boost of antioxidants that help protect the skin from free radicals and promote a healthy complexion. - Orange oil possesses anti-inflammatory properties, aiding in soothing and calming the skin after waxing, reducing redness and irritation. OUR POST-OIL WAX IS FOR YOU: 1. Post-wax oils are often infused with moisturizing ingredients that hydrate the skin, helping to combat dryness and maintain a soft and supple texture. 2. The application of post-wax oil provides soothing relief to the skin, reducing any redness or irritation caused by the waxing process. 3. Antibacterial agents that protect the skin from potential infections, ensuring a clean and hygienic post-waxing experience.",
+      "features": [
+        "natural ingredients",
+        "orange Oil",
+        "Post-Wax",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/orange-post-wax-oil",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/9_Orange_Post_Wax_oil.png?v=1767952847",
+      "vendor": "Richelon",
+      "productType": "Post-Wax Oil",
+      "lastScraped": 1775482500057
+    },
+    "9732839047487": {
+      "id": 9732839047487,
+      "title": "Rose Pre-Wax Deep Cleanser (250ml)",
+      "price": "630.00",
+      "compareAtPrice": "900.00",
+      "onSale": true,
+      "description": "Rose extract is known for its hydrating properties, helping to maintain the skin's moisture balance and preventing excessive dryness. - Rose is used to maintain the skin's natural pH balance, ensuring optimal conditions for the waxing process. - Rose has natural antibacterial properties, which can help minimize the risk of infections and promote a clean waxing experience. OUR PRE-WAX CLEANSER IS FOR YOU: 1. Pre-wax cleanser provide a gentle and effective cleansing of the skin, removing impurities, dirt, and excess oils without harsh chemicals 2. The gentle cleansing action helps prevent breakouts by removing excess oil and impurities from the pores. 3. Clean and well-prepared skin allows for better wax adhesion, ensuring the wax adheres to the hair rather than the skin for more effective hair removal.",
+      "features": [
+        "cleanser",
+        "Pre-Wax",
+        "rose cleanser"
+      ],
+      "link": "https://richelon.in/products/rose-pre-wax-deep-cleanser",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/Richelon_website_products.png?v=1768200883",
+      "vendor": "Richelon",
+      "productType": "Pre-Wax Cleanser",
+      "lastScraped": 1775482500058
+    },
+    "9732752048447": {
+      "id": 9732752048447,
+      "title": "Aloe Vera Brazilian Cube Wax (400g)",
+      "price": "675.00",
+      "compareAtPrice": "900.00",
+      "onSale": true,
+      "description": "OUR WAX IS FOR YOU: 1. Richelon Brazilian Cube Wax has been crafted by blending clean natural ingredients and pure natural oil extracts and antioxidants. 2. Brazilian cube waxes are designed with a gentle formulation, making them suitable for sensitive areas like the bikini line, underarms, and face. 3. The cube format of the wax makes it easy to handle and store, offering a convenient solution",
+      "features": [
+        "Aloe Vera",
+        "bean wax",
+        "bikini wax",
+        "cube wax",
+        "face wax",
+        "green wax",
+        "natural ingredients",
+        "safe wax",
+        "sensitive skin",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/aloe-vera-brazilian-cube-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/Aloe_Vera_Cube.png?v=1767960065",
+      "vendor": "Richelon",
+      "productType": "Brazilian Cube Wax",
+      "lastScraped": 1775482500058
+    },
+    "9732749951295": {
+      "id": 9732749951295,
+      "title": "White Chocolate Brazilian Cube Wax (400g)",
+      "price": "675.00",
+      "compareAtPrice": "900.00",
+      "onSale": true,
+      "description": "WITH REVITALIZING PROPERTIES: - White chocolate energizes and revitalizes the skin while hydrating the skin - It creates a pleasant and therapeutic experience, thereby relieving the discomfort normally associated with waxing. OUR WAX IS FOR YOU: 1. Richelon Brazilian Wax has been crafted by blending clean natural ingredients and pure natural oil extracts and antioxidants . 2. Brazilian cube waxes are designed with a gentle formulation, making them suitable for sensitive areas like the bikini line, underarms, and face. 3. The cube format of the wax makes it easy to handle and store, offering a convenient solution",
+      "features": [
+        "bikini wax",
+        "face wax",
+        "natural ingredients",
+        "peel off wax",
+        "safe wax",
+        "sensitive skin",
+        "wax",
+        "wax for underarms",
+        "white chocolate"
+      ],
+      "link": "https://richelon.in/products/white-chocolate-brazilian-cube-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/White_Chocolate_Cube.png?v=1767960145",
+      "vendor": "Richelon",
+      "productType": "Brazilian Cube Wax",
+      "lastScraped": 1775482500059
+    },
+    "9732737990975": {
+      "id": 9732737990975,
+      "title": "Charcoal Brazilian Cube Wax (400g)",
+      "price": "675.00",
+      "compareAtPrice": "900.00",
+      "onSale": true,
+      "description": "WITH DETOXIFYING PROPERTIES : - Activated Charcoal is the King of skin cleansing, leaving your pores tight and free of dirt. - Charcoal is revered the world over for its potent detoxifying abilities makes your skin look younger, brighter and smooth OUR WAX IS FOR YOU: 1. Richelon Brazilian Wax has been crafted by blending clean natural ingredients and pure natural oil extracts and antioxidants. 2. Brazilian cube waxes are designed with a gentle formulation, making them suitable for sensitive areas like the bikini line, underarms, and face. 3. The cube format of the wax makes it easy to handle and store, offering a convenient solution",
+      "features": [
+        "bean wax",
+        "bikini wax",
+        "black wax",
+        "cube wax",
+        "natural ingredients",
+        "peel off wax",
+        "safe wax",
+        "sensitive skin",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/charcoal-brazilian-cube-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/Charcoal_Cube.png?v=1767960206",
+      "vendor": "Richelon",
+      "productType": "Brazilian Cube Wax",
+      "lastScraped": 1775482500059
+    },
+    "9732702929215": {
+      "id": 9732702929215,
+      "title": "White Chocolate Liposoluble Cartridge Wax (100g)",
+      "price": "300.00",
+      "compareAtPrice": null,
+      "onSale": false,
+      "description": "BUY 2 CARTRIDGE WAX GET 1 FREE ADD 3 CARTRIDGE WAX IN CART TO GET 3RD WAX FREE FOR A QUICK &amp; CONVENIENT WAX EXPERIENCE - White chocolate energizes and revitalizes the skin while hydrating your skin. - It creates a pleasant and therapeutic experience, thereby relieving the discomfort normally associated with waxing. OUR WAX IS FOR YOU: 1. Richelon has a wide range of cartridge Wax for different skin types. 2. It reduces the need of a spatula and ensure no external surface touch or tampering of the product. This makes the Cartridge wax the safest product for waxing needs. 3. Cartridge wax is for one time use only",
+      "features": [
+        "CARTRIDGE WAX",
+        "chocolate",
+        "liposoluble",
+        "natural ingredients",
+        "ROLL ON WAX",
+        "safe wax",
+        "wax",
+        "white"
+      ],
+      "link": "https://richelon.in/products/white-chocolate-liposoluble-cartridge-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/17.png?v=1772424376",
+      "vendor": "Richelon",
+      "productType": "Cartridge Wax",
+      "lastScraped": 1775482500059
+    },
+    "9732694245695": {
+      "id": 9732694245695,
+      "title": "Aloe Vera Liposoluble Cartridge Wax (100g)",
+      "price": "300.00",
+      "compareAtPrice": null,
+      "onSale": false,
+      "description": "BUY 2 CARTRIDGE WAX GET 1 FREE ADD 3 CARTRIDGE WAX TO CART TO GET 3RD WAX FOR FREE FOR A QUICK &amp; CONVENIENT WAX EXPERIENCE - Aloe Vera's healing properties beautifully enhances your skin’s natural firmness and keeps it well hydrated. - Aloe Vera eliminates redness leaving the skin moisturized, supple and smooth OUR WAX IS FOR YOU: 1. Richelon has a wide range of cartridge Wax for different skin types. 2. It reduces the need of a spatula and ensure no external surface touch or tampering of the product. This makes the Cartridge wax the safest product for waxing needs. 3. Cartridge wax is for one time use only",
+      "features": [
+        "Aloe Vera",
+        "CARTRIDGE WAX",
+        "green wax",
+        "liposoluble",
+        "natural ingredients",
+        "safe wax",
+        "sensitive skin",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/aloe-liposoluble-cartridge-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/19.png?v=1772424421",
+      "vendor": "Richelon",
+      "productType": "Cartridge Wax",
+      "lastScraped": 1775482500060
+    },
+    "9732671177023": {
+      "id": 9732671177023,
+      "title": "Platinum Liposoluble Cartridge Wax (100g)",
+      "price": "300.00",
+      "compareAtPrice": null,
+      "onSale": false,
+      "description": "BUY 2 CARTRIDGE WAX GET 1 FREE ADD 3 CARTRIDGE WAX TO CART GET 3RD WAX FOR FREE A QUICK &amp; CONVENIENT WAX EXPERIENCE: - Platinum wax is designed to nourish and hydrate skin while keeping it balanced and healthy - This luxurious wax has been formulated to illuminate and revitalize your skin OUR WAX IS FOR YOU: 1. Richelon has a wide range of cartridge Wax for different skin types. 2. It reduces the need of a spatula and ensure no external surface touch or tampering of the product. This makes the Cartridge wax the safest product for waxing needs. 3. Cartridge wax is for one time use only",
+      "features": [
+        "CARTRIDGE WAX",
+        "gray wax",
+        "liposoluble",
+        "natural ingredients",
+        "platinum wax",
+        "ROLL ON WAX",
+        "safe wax",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/platinum-liposoluble-cartridge-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/18.png?v=1772424448",
+      "vendor": "Richelon",
+      "productType": "Cartridge Wax",
+      "lastScraped": 1775482500060
+    },
+    "9731288793407": {
+      "id": 9731288793407,
+      "title": "Kesar Chandan Liposoluble Pro Wax (800g)",
+      "price": "1200.00",
+      "compareAtPrice": "1600.00",
+      "onSale": true,
+      "description": "OUR WAX IS FOR YOU: 1. This Wax is for NORMAL SKIN TYPES 2. Richelon wax has been crafted by blending clean natural ingredients and pure natural oil extracts and antioxidants. 3. Waxing reduces hair growth, it reduces excessive oil and dirt from the pores that enhances and improves skin tone. 4. Richelon wax is versatile and can be used for various types of hair growth. 5. Our Wax helps calm your skin, and our anti-inflammatory usage of ingredients help with redness that arises post waxing.",
+      "features": [
+        "kesar chandan",
+        "liposoluble",
+        "natural ingredients",
+        "safe wax",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/kesar-chandan-liposoluble-pro-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/5.png?v=1772184907",
+      "vendor": "Richelon",
+      "productType": "Liposoluble Wax",
+      "lastScraped": 1775482500061
+    },
+    "9731284500799": {
+      "id": 9731284500799,
+      "title": "Platinum Liposoluble Pro Wax (800g)",
+      "price": "1200.00",
+      "compareAtPrice": "1600.00",
+      "onSale": true,
+      "description": "OUR WAX IS FOR YOU: 1. This Wax is for SENSITIVE SKIN TYPES 2. Richelon wax has been crafted by blending clean natural ingredients and pure natural oil extracts and antioxidants. 3. Waxing reduces hair growth, it reduces excessive oil and dirt from the pores that enhances and improves skin tone. 4. Richelon wax is versatile and can be used for various types of hair growth. 5. Our Wax helps calm your skin, and our anti-inflammatory usage of ingredients help with redness that arises post waxing.",
+      "features": [
+        "liposoluble",
+        "natural ingredients",
+        "platinum",
+        "safe wax",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/platinum-liposoluble-pro-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/6.png?v=1772424690",
+      "vendor": "Richelon",
+      "productType": "Liposoluble Wax",
+      "lastScraped": 1775482500061
+    },
+    "9731279421759": {
+      "id": 9731279421759,
+      "title": "Rose Liposoluble Pro Wax (800)g",
+      "price": "1200.00",
+      "compareAtPrice": "1600.00",
+      "onSale": true,
+      "description": "OUR WAX IS FOR YOU: 1. This Wax is for SENSITIVE SKIN TYPES 2. Richelon wax has been crafted by blending clean natural ingredients and pure natural oil extracts and antioxidants. 3. Waxing reduces hair growth, it reduces excessive oil and dirt from the pores that enhances and improves skin tone. 4. Richelon wax is versatile and can be used for various types of hair growth. 5. Our Wax helps calm your skin, and our anti-inflammatory usage of ingredients help with redness that arises post waxing.",
+      "features": [
+        "liposoluble",
+        "natural ingredients",
+        "rose",
+        "safe wax",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/rose-liposoluble-pro-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/7.png?v=1772184830",
+      "vendor": "Richelon",
+      "productType": "Liposoluble Wax",
+      "lastScraped": 1775482500061
+    },
+    "9731278373183": {
+      "id": 9731278373183,
+      "title": "Aloe Vera Liposoluble Pro Wax (800g)",
+      "price": "1200.00",
+      "compareAtPrice": "1600.00",
+      "onSale": true,
+      "description": "OUR WAX IS FOR YOU: 1. This Wax is for SENSITIVE SKIN TYPES 2. Richelon wax has been crafted by blending clean natural ingredients and pure natural oil extracts and antioxidants. 3. Waxing reduces hair growth, it reduces excessive oil and dirt from the pores that enhances and improves skin tone. 4. Richelon wax is versatile and can be used for various types of hair growth. 5. Our Wax helps calm your skin, and our anti-inflammatory usage of ingredients help with redness that arises post waxing.",
+      "features": [
+        "Aloe Vera",
+        "liposoluble",
+        "natural ingredients",
+        "safe wax",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/aloe-vera-liposoluble-pro-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/1_4a315e1b-be8f-4abc-905f-6be759b4f3a8.png?v=1772424884",
+      "vendor": "Richelon",
+      "productType": "Liposoluble Wax",
+      "lastScraped": 1775482500061
+    },
+    "9731277685055": {
+      "id": 9731277685055,
+      "title": "Moroccan argan oil Liposoluble Pro Wax (800g)",
+      "price": "1200.00",
+      "compareAtPrice": "1600.00",
+      "onSale": true,
+      "description": "OUR WAX IS FOR YOU: 1. This Wax is for DRY SKIN TYPES 2. Richelon wax has been crafted by blending clean natural ingredients and pure natural oil extracts and antioxidants . 3. Waxing reduces hair growth, it reduces excessive oil and dirt from the pores that enhances and improves skin tone. 4. Richelon wax is versatile and can be used for various types of hair growth. 5. Our Wax helps calm your skin, and our anti-inflammatory usage of ingredients help with redness that arises post waxing.",
+      "features": [
+        "liposoluble",
+        "Moroccan Argan",
+        "wax"
+      ],
+      "link": "https://richelon.in/products/morrocon-argan-oil-liposoluble-pro-wax",
+      "image": "https://cdn.shopify.com/s/files/1/0901/1809/5167/files/2_d7f8c9f6-0b57-486c-a1f7-4e5b1dacb99f.png?v=1772184868",
+      "vendor": "Richelon",
+      "productType": "Liposoluble Wax",
+      "lastScraped": 1775482500062
+    }
+  },
+  "knowledge": {
+    "https://richelon.in/": {
+      "url": "https://richelon.in/",
+      "content": "Skip to content Welcome to our store Trusted by 1000+ Salons FREE DELIVERY ON PREPAID ORDER ₹1500 BUY 2 CARTRIDGE WAX GET 1 FREE BUY 2 GET 1 ON SPARKLING PINK MANI PEDI BUY 2 GET 1 FREE ON RUBBER MASK Item added to your cart View cart Check out Continue shopping Be a Smart Salon with Richelon Deliver 25% more services than ordinary wax brands and increase your Salon Profitability Skip to product information Open media 1 in modal 1 / of 7 White Chocolate Liposoluble Pro Wax (800g) View full details Customer Favorites The favourites everyone keeps coming back to! Cartridge Liposoluble Wax Richelon offers a diverse selection of Cartridge Liposoluble Wax tailored to various... Cartridge Liposoluble Wax Manicure Pedicure Discover the ultimate nail care experience with Richelon's Mani-Pedi Kit. From meticulous... Manicure Pedicure Rubber Gel Mask Revitalize your skin with our Rubber Masks enriched with superfoods like Kiwi,... Rubber Gel Mask 1 / of 3 View all Featured Product Liposoluble Wax for smooth skin! Classic White Chocolate Liposoluble Wax (800g) Sale Classic White Chocolate Liposoluble Wax (800g) Regular price MRP ₹ 799.00 (tax included) Regular price MRP ₹ 1,550.00 (tax included) Sale price MRP ₹ 799.00 (tax included) Sale Star Dust Liposoluble Wax (Limited Edition) (800g) Sale Star Dust Liposoluble Wax (Limited Edition) (800g) Regular price MRP ₹ 1,200.00 (tax included) Regular price MRP ₹ 1,600.00 (tax included) Sale price MRP ₹ 1,200.00 (tax included) Sale Kesar Chandan Liposoluble Pro Wax (800g) Sale Kesar Chandan Liposoluble Pro Wax (800g) Regular price MRP ₹ 1,200.00 (tax included) Regular price MRP ₹ 1,600.00 (tax included) Sale price MRP ₹ 1,200.00 (tax included) Sale Platinum Liposoluble Pro Wax (800g) Sale Platinum Liposoluble Pro Wax (800g) Regular price MRP ₹ 1,200.00 (tax included) Regular price MRP ₹ 1,600.00 (tax included) Sale price MRP ₹ 1,200.00 (tax included) Sale Rose Liposoluble Pro Wax (800)g Sale Rose Liposoluble Pro Wax (800)g Regular price MRP ₹ 1,200.00 (tax included) Regular price MRP ₹ 1,600.00 (tax included) Sale price MRP ₹ 1,200.00 (tax included) Sale Aloe Vera Liposoluble Pro Wax (800g) Sale Aloe Vera Liposoluble Pro Wax (800g) Regular price MRP ₹ 1,200.00 (tax included) Regular price MRP ₹ 1,600.00 (tax included) Sale price MRP ₹ 1,200.00 (tax included) Sale Moroccan argan oil Liposoluble Pro Wax (800g) Sale Moroccan argan oil Liposoluble Pro Wax (800g) Regular price MRP ₹ 1,200.00 (tax included) Regular price MRP ₹ 1,600.00 (tax included) Sale price MRP ₹ 1,200.00 (tax included) Sale White Chocolate Liposoluble Pro Wax (800g) Sale White Chocolate Liposoluble Pro Wax (800g) Regular price MRP ₹ 1,200.00 (tax included) Regular price MRP ₹ 1,600.00 (tax included) Sale price MRP ₹ 1,200.00 (tax included) Sale 1 / of 8 View all 100% Skin-Happy Where Nature Meets Innovation We blend the finest botanical ingredients with cutting-edge formulations to deliver skincare that is natural and effective. From nourishing facials to smooth waxing solutions, our products are crafted to enhance your skin’s natural glow and health. 1 / of 3 Our USP Result-driven Skincare powered by clean actives Clean Ingredients Sulphate Free No Synthetic Fragrance Cruelty Free No Dyes Made In India 1 / of 6 About Us Essence of True Skin Care Wellness: Purest of pure treasured ingredients from the Indian heritage, known for their restorative and rejuvenating effects both inside and out. We believe beauty is wellness.Kindness: Our promise to our consumers is that all our products are cruelty free. The incomparable beauty of Richelon comes from soulful consideration. We believe beauty is kindness. Tutorial Videos Master the technique, elevate results Customers are saying 4.20 ★ (10) Verified Blog posts View all You Can’t Change Your Skin Type, But You Can Ca... November 11, 2025Every skin tells a story — one of change, resilience, and natural beauty. While you can’t change your skin type, what truly matters is how you care for it. Each... You Can’t Change Your Skin Type, But You Can Ca... November 11, 2025Every skin tells a story — one of change, resilience, and natural beauty. While you can’t change your skin type, what truly matters is how you care for it. Each... Tackling Hyperpigmentation with Niacinamide – A... April 17, 2025Hyperpigmentation is one of the most common skin concerns, caused by sun exposure, hormonal changes, and aging. Niacinamide, a powerhouse ingredient in skincare, is a form of Vitamin B3 known... Tackling Hyperpigmentation with Niacinamide – A... April 17, 2025Hyperpigmentation is one of the most common skin concerns, caused by sun exposure, hormonal changes, and aging. Niacinamide, a powerhouse ingredient in skincare, is a form of Vitamin B3 known... Restore Your Glow with Richelon: The Ultimate P... March 10, 2025Holi is all about vibrant colours, joy, and unforgettable moments, but once the festivities end, your skin needs some extra \"Love\". The harsh chemicals in colours can cause stains, dryness,... Restore Your Glow with Richelon: The Ultimate P... March 10, 2025Holi is all about vibrant colours, joy, and unforgettable moments, but once the festivities end, your skin needs some extra \"Love\". The harsh chemicals in colours can cause stains, dryness,... 1 / of 3 View all Choosing a selection results in a full page refresh. Opens in a new window.",
+      "lastScraped": 1775482500004
+    },
+    "https://richelon.in/pages/about-us": {
+      "url": "https://richelon.in/pages/about-us",
+      "content": "Skip to content Welcome to our store Trusted by 1000+ Salons FREE DELIVERY ON PREPAID ORDER ₹1500 BUY 2 CARTRIDGE WAX GET 1 FREE BUY 2 GET 1 ON SPARKLING PINK MANI PEDI BUY 2 GET 1 FREE ON RUBBER MASK Item added to your cart View cart Check out Continue shopping Terms and Conditions Welcome to Rich Personal Care! By accessing or using our website, you agree to the following Terms of Service (\"Terms\"). Please read them carefully before placing an order or using our services. If you disagree with these Terms, please refrain from using our website. 1. GENERAL TERMS 1.1 Website OwnershipThis website is owned and operated by Rich Personal Care. All content, including text, images, graphics, logos, and designs, is proprietary and protected under applicable intellectual property laws. 1.2 Eligibility You must be at least 18 years old to use this website or place an order.By using this website, you confirm your legal capacity to enter into a binding contract.1.3 Amendments to TermsWe may revise these Terms at any time without prior notice. Updates will be posted on this page, and continued use of our website constitutes acceptance of the revised Terms.2. DISCLAIMER2.1 Non-Medical UseOur products are intended for cosmetic purposes only and are not designed to diagnose, treat, cure, or prevent any medical condition.2.2 External Use OnlyProducts are for external use only. Avoid contact with eyes, mucous membranes, and open wounds. In case of irritation or adverse reactions, discontinue use immediately and consult a healthcare professional.2.3 Customer ResponsibilityYou are responsible for reviewing product ingredients and performing patch tests before use to check for potential allergies or sensitivities. 3. PRODUCTS AND SERVICES 3.1 Product InformationWe aim to provide accurate product descriptions and images. However, variations in appearance may occur due to display settings or other factors.3.2 PricingAll prices are listed in INR and inclusive of applicable taxes unless specified otherwise. Prices are subject to change without notice.3.3 Product AvailabilityProducts are subject to availability. If an item becomes unavailable after an order is placed, we will notify you promptly and provide alternatives or a refund. 4. ORDERS AND PAYMENTS 4.1 Order ConfirmationPlacing an order signifies your acceptance of these Terms. We reserve the right to cancel orders for reasons such as stock unavailability, payment issues, or suspected fraud.4.2 Payment SecurityPayments are processed securely through third-party payment gateways. We do not store or manage your payment information.4.3 Non-Cancellation PolicyOnce an order is placed, it cannot be cancelled. Please review your order carefully before proceeding to checkout. 5. WARRANTIES AND INDEMNITY 5.1 No WarrantiesRich Personal Care provides products and services \"as is\" and makes no express or implied warranties, including warranties of merchantability, fitness for a particular purpose, or non- infringement.5.2 Customer IndemnityBy using our website and purchasing our products, you agree to indemnify, defend, and hold harmless Rich Personal Care, its affiliates, and employees from any claims, liabilities, damages, costs, or expenses arising from: Misuse of products. Non-compliance with these Terms. Alleged violations of third-party rights. 6. LIMITATION OF LIABILITY Rich Personal Care shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising from: Use or misuse of our products. Reliance on the information provided on our website. Delays in delivery due to unforeseen circumstances. Our maximum liability, if any, shall not exceed the purchase price of the product in question. 7. PAYMENTS AND TRANSACTIONS7.1. Payment MethodsWe accept payments through secure third-party payment gateways. Available methods may include credit cards, debit cards, net banking, UPI, and other payment services. The specific options will be displayed during the checkout process.7.2. Third-Party Payment Gateways Payments made on our website are processed securely by third-party payment gateway providers. These providers adhere to industry standards for encryption and data security to protect your payment information. We do not store or have access to your full payment card details.7.3. Customer ResponsibilityYou are responsible for ensuring that the payment information you provide is accurate and authorized. We are not liable for any errors or issues arising from incorrect payment details or unauthorized transactions.7.4. Payment ConfirmationOnce a payment is successfully processed, you will receive a confirmation email or message with your order details. If you do not receive confirmation, please contact our support team immediately.7.5. Failed or Declined PaymentsIn the event of a payment failure or decline: Ensure sufficient funds are available in your account or card. Contact your bank or payment service provider for assistance. If the issue persists, contact our customer support for alternative solutions. 7.6. Refunds and ChargebacksRefunds are processed as per our Returns and Refunds Policy. In case of disputes or chargebacks, we reserve the right to investigate and take appropriate action. Customers found abusing the chargeback process may be prohibited from further transactions.7.7. Taxes and ChargesPrices displayed on our website include applicable taxes unless stated otherwise. You are responsible for any additional charges imposed by your bank or payment provider, such as currency conversion fees or transaction fees. 8. ACCURACY OF INFORMATION While we strive to provide accurate information, we do not guarantee the completeness, accuracy, or reliability of content on this website. The use of any information or materials is at your own risk. 9. THIRD-PARTY LINKS Our website may contain links to third-party websites for convenience. These links do not signify our endorsement of the content or services offered. We are not responsible for the accuracy, security, or privacy practices of these websites. Customer Indemnity for Third-Party Links: You agree to indemnify and hold Rich Personal Care harmless from any claims or damages resulting from your use of third-party links or services. 10. INTELLECTUAL PROPERTY (IP) RIGHTS10.1. Ownership of ContentAll intellectual property on this website, including designs, images, text, trademarks, and logos, belongs to Rich Personal Care or its licensors.10.2. Prohibited UseYou may not reproduce, distribute, modify, or exploit any content from this website without prior written consent from Rich Personal Care.10.3. User ContentBy submitting content, such as reviews or feedback, you grant Rich Personal Care a non- exclusive, royalty-free, perpetual license to use, reproduce, and modify such content for promotional purposes. 11. GOVERNING LAW These Terms are governed by and construed under the laws of India. Any disputes will be subject to the exclusive jurisdiction of the courts located in Mumbai. 12. CONTACT US For any questions, concerns, or support, please contact us: Email: info@richelon.in Phone: +91 9324979150 Thank you for trusting Rich Personal Care. We’re delighted to be part of your self-care journey. Our Beliefs At Richelon we take pride in creating a safe, innovative and happy work place. People: Our policies are designed to foster a culture of respect, integrity, and fairness Process: We believe in maintaining complete transparency in all our business transactions Product: We use clean, high-quality ingredients to deliver superior products.Purpose: Our actions are guided by a strong ethical code, ensuring fairness and honesty. These beliefs are the foundation of our values of Consistency, Commitment, Reliability, Ethical work, Trust, and Transparency. They drive our mission to provide high-quality, sustainable, and ethically produced beauty solutions. Akshaj's MottoInnovate, Elevate, and Care – Crafting Excellence for Every Skin Aanchal's MottoEmpowering beauty through purity, inclusivity and care Choosing a selection results in a full page refresh. Opens in a new window.",
+      "lastScraped": 1775482500154
+    },
+    "https://richelon.in/pages/contact": {
+      "url": "https://richelon.in/pages/contact",
+      "content": "Skip to content Welcome to our store Trusted by 1000+ Salons FREE DELIVERY ON PREPAID ORDER ₹1500 BUY 2 CARTRIDGE WAX GET 1 FREE BUY 2 GET 1 ON SPARKLING PINK MANI PEDI BUY 2 GET 1 FREE ON RUBBER MASK Item added to your cart View cart Check out Continue shopping Contact Us Contact form Name Email * Phone number Comment Send Choosing a selection results in a full page refresh. Opens in a new window.",
+      "lastScraped": 1775482500337
+    },
+    "https://richelon.in/policies/terms-of-service": {
+      "url": "https://richelon.in/policies/terms-of-service",
+      "content": "Skip to content Welcome to our store Trusted by 1000+ Salons FREE DELIVERY ON PREPAID ORDER ₹1500 BUY 2 CARTRIDGE WAX GET 1 FREE BUY 2 GET 1 ON SPARKLING PINK MANI PEDI BUY 2 GET 1 FREE ON RUBBER MASK Item added to your cart View cart Check out Continue shopping Terms of service Welcome to Rich Personal Care! By accessing or using our website, you agree to the following Terms of Service (\"Terms\"). Please read them carefully before placing an order or using our services. If you disagree with these Terms, please refrain from using our website. 1. GENERAL TERMS 1.1 Website OwnershipThis website is owned and operated by Rich Personal Care. All content, including text, images, graphics, logos, and designs, is proprietary and protected under applicable intellectual property laws. 1.2 Eligibility You must be at least 18 years old to use this website or place an order.By using this website, you confirm your legal capacity to enter into a binding contract.1.3 Amendments to TermsWe may revise these Terms at any time without prior notice. Updates will be posted on this page, and continued use of our website constitutes acceptance of the revised Terms.2. DISCLAIMER2.1 Non-Medical UseOur products are intended for cosmetic purposes only and are not designed to diagnose, treat, cure, or prevent any medical condition.2.2 External Use OnlyProducts are for external use only. Avoid contact with eyes, mucous membranes, and open wounds. In case of irritation or adverse reactions, discontinue use immediately and consult a healthcare professional.2.3 Customer ResponsibilityYou are responsible for reviewing product ingredients and performing patch tests before use to check for potential allergies or sensitivities. 3. PRODUCTS AND SERVICES 3.1 Product InformationWe aim to provide accurate product descriptions and images. However, variations in appearance may occur due to display settings or other factors.3.2 PricingAll prices are listed in INR and inclusive of applicable taxes unless specified otherwise. Prices are subject to change without notice.3.3 Product AvailabilityProducts are subject to availability. If an item becomes unavailable after an order is placed, we will notify you promptly and provide alternatives or a refund. 4. ORDERS AND PAYMENTS 4.1 Order ConfirmationPlacing an order signifies your acceptance of these Terms. We reserve the right to cancel orders for reasons such as stock unavailability, payment issues, or suspected fraud.4.2 Payment SecurityPayments are processed securely through third-party payment gateways. We do not store or manage your payment information.4.3 Non-Cancellation PolicyOnce an order is placed, it cannot be cancelled. Please review your order carefully before proceeding to checkout. 5. WARRANTIES AND INDEMNITY 5.1 No WarrantiesRich Personal Care provides products and services \"as is\" and makes no express or implied warranties, including warranties of merchantability, fitness for a particular purpose, or non- infringement.5.2 Customer IndemnityBy using our website and purchasing our products, you agree to indemnify, defend, and hold harmless Rich Personal Care, its affiliates, and employees from any claims, liabilities, damages, costs, or expenses arising from: Misuse of products. Non-compliance with these Terms. Alleged violations of third-party rights. 6. LIMITATION OF LIABILITY Rich Personal Care shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising from: Use or misuse of our products. Reliance on the information provided on our website. Delays in delivery due to unforeseen circumstances.Our maximum liability, if any, shall not exceed the purchase price of the product in question. 7. PAYMENTS AND TRANSACTIONS7.1. Payment MethodsWe accept payments through secure third-party payment gateways. Available methods may include credit cards, debit cards, net banking, UPI, and other payment services. The specific options will be displayed during the checkout process.7.2. Third-Party Payment Gateways Payments made on our website are processed securely by third-party payment gateway providers. These providers adhere to industry standards for encryption and data security to protect your payment information. We do not store or have access to your full payment card details.7.3. Customer ResponsibilityYou are responsible for ensuring that the payment information you provide is accurate and authorized. We are not liable for any errors or issues arising from incorrect payment details or unauthorized transactions.7.4. Payment ConfirmationOnce a payment is successfully processed, you will receive a confirmation email or message with your order details. If you do not receive confirmation, please contact our support team immediately.7.5. Failed or Declined PaymentsIn the event of a payment failure or decline: Ensure sufficient funds are available in your account or card. Contact your bank or payment service provider for assistance. If the issue persists, contact our customer support for alternative solutions. 7.6. Refunds and ChargebacksRefunds are processed as per our Returns and Refunds Policy. In case of disputes or chargebacks, we reserve the right to investigate and take appropriate action. Customers found abusing the chargeback process may be prohibited from further transactions.7.7. Taxes and ChargesPrices displayed on our website include applicable taxes unless stated otherwise. You are responsible for any additional charges imposed by your bank or payment provider, such as currency conversion fees or transaction fees. 8. ACCURACY OF INFORMATIONWhile we strive to provide accurate information, we do not guarantee the completeness, accuracy, or reliability of content on this website. The use of any information or materials is at your own risk. 9. THIRD-PARTY LINKSOur website may contain links to third-party websites for convenience. These links do not signify our endorsement of the content or services offered. We are not responsible for the accuracy, security, or privacy practices of these websites. Customer Indemnity for Third-Party Links: You agree to indemnify and hold Rich Personal Care harmless from any claims or damages resulting from your use of third-party links or services. 10. INTELLECTUAL PROPERTY (IP) RIGHTS10.1. Ownership of ContentAll intellectual property on this website, including designs, images, text, trademarks, and logos, belongs to Rich Personal Care or its licensors.10.2. Prohibited UseYou may not reproduce, distribute, modify, or exploit any content from this website without prior written consent from Rich Personal Care.10.3. User ContentBy submitting content, such as reviews or feedback, you grant Rich Personal Care a non- exclusive, royalty-free, perpetual license to use, reproduce, and modify such content for promotional purposes. 11. GOVERNING LAWThese Terms are governed by and construed under the laws of India. Any disputes will be subject to the exclusive jurisdiction of the courts located in Mumbai. 12. CONTACT US For any questions, concerns, or support, please contact us: Email: info@richelon.in Phone: +91 9324979150 Thank you for trusting Rich Personal Care. We’re delighted to be part of your self-care journey. Choosing a selection results in a full page refresh. Opens in a new window.",
+      "lastScraped": 1775482500404
+    },
+    "https://richelon.in/policies/refund-policy": {
+      "url": "https://richelon.in/policies/refund-policy",
+      "content": "Skip to content Welcome to our store Trusted by 1000+ Salons FREE DELIVERY ON PREPAID ORDER ₹1500 BUY 2 CARTRIDGE WAX GET 1 FREE BUY 2 GET 1 ON SPARKLING PINK MANI PEDI BUY 2 GET 1 FREE ON RUBBER MASK Item added to your cart View cart Check out Continue shopping Refund policy RETURNS & REFUNDS We take pride in delivering exceptional products, but if something isn’t right, we’re here to help.Eligible Returns: You may return your product within 15 days of delivery if:1. It arrives damaged due to transit mishandling.2. You receive an incorrect product. To start the return process, reach out to our customer service team at info@richelon.in or call +91 9324979150 with: A brief description of the issue. Clear photographs and videos of the product and its packaging at the time of opening the package. Important Notes: Returned items must be in their original condition, unused, and in their original packaging. Refunds will be initiated after thorough inspection of the returned product. Return shipping costs are non-refundable unless the return is due to our error. We’re here to make things right!CANCELLATION AND EXCHANGE POLICYWe believe in thorough decision-making when it comes to beauty and self-care. As such, we maintain a strict no-cancellation, no-exchange, and no-returns policy, except as outlined in the Returns & Refunds section.Please double-check your order details before finalizing your purchase to avoid any inconvenience. Choosing a selection results in a full page refresh. Opens in a new window.",
+      "lastScraped": 1775482500681
+    },
+    "https://richelon.in/policies/shipping-policy": {
+      "url": "https://richelon.in/policies/shipping-policy",
+      "content": "Skip to content Welcome to our store Trusted by 1000+ Salons FREE DELIVERY ON PREPAID ORDER ₹1500 BUY 2 CARTRIDGE WAX GET 1 FREE BUY 2 GET 1 ON SPARKLING PINK MANI PEDI BUY 2 GET 1 FREE ON RUBBER MASK Item added to your cart View cart Check out Continue shopping Shipping policy SHIPPING POLICYWe aim to deliver your favorite beauty products right to your doorstep, safely and efficiently.Domestic Shipping - Delivery within India takes 10-15 business days from the dispatch date.- While we strive to meet these timelines, unexpected delays due to weather conditions, natural disasters, or other force majeure events may occur. In such cases, we appreciate your patience and understanding, as we cannot be held responsible for delays beyond our control. International ShippingCurrently, we ship only within India. Stay tuned - we’re working on bringing our products to a global audience soon! We’re dedicated to ensuring your shopping experience is smooth and satisfying. For further assistance, our customer support team is just an email at info@richelon.in or a call away at +91 9324979150. Thank you for choosing Rich Personal Care - your go-to destination for indulgent self-care. Choosing a selection results in a full page refresh. Opens in a new window.",
+      "lastScraped": 1775482500771
+    },
+    "https://richelon.in/policies/privacy-policy": {
+      "url": "https://richelon.in/policies/privacy-policy",
+      "content": "Skip to content Welcome to our store Trusted by 1000+ Salons FREE DELIVERY ON PREPAID ORDER ₹1500 BUY 2 CARTRIDGE WAX GET 1 FREE BUY 2 GET 1 ON SPARKLING PINK MANI PEDI BUY 2 GET 1 FREE ON RUBBER MASK Item added to your cart View cart Check out Continue shopping Privacy policy Last updated: March 20, 2026 This Privacy Policy describes how Richelon (the \"Site\", \"we\", \"us\", or \"our\") collects, uses, and discloses your personal information when you visit, use our services, or make a purchase from richelon.in (the \"Site\") or otherwise communicate with us regarding the Site (collectively, the \"Services\"). For purposes of this Privacy Policy, \"you\" and \"your\" means you as the user of the Services, whether you are a customer, website visitor, or another individual whose information we have collected pursuant to this Privacy Policy. Please read this Privacy Policy carefully. Changes to This Privacy Policy We may update this Privacy Policy from time to time, including to reflect changes to our practices or for other operational, legal, or regulatory reasons. We will post the revised Privacy Policy on the Site, update the \"Last updated\" date and take any other steps required by applicable law. How We Collect and Use Your Personal Information To provide the Services, we collect and have collected over the past 12 months personal information about you from a variety of sources, as set out below. The information that we collect and use varies depending on how you interact with us. In addition to the specific uses set out below, we may use information we collect about you to communicate with you, provide or improve or improve the Services, comply with any applicable legal obligations, enforce any applicable terms of service, and to protect or defend the Services, our rights, and the rights of our users or others. What Personal Information We Collect The types of personal information we obtain about you depends on how you interact with our Site and use our Services. When we use the term \"personal information\", we are referring to information that identifies, relates to, describes or can be associated with you. The following sections describe the categories and specific types of personal information we collect. Information We Collect Directly from You Information that you directly submit to us through our Services may include: Contact details including your name, address, phone number, and email. Order information including your name, billing address, shipping address, payment confirmation, email address, and phone number. Account information including your username, password, security questions and other information used for account security purposes. Customer support information including the information you choose to include in communications with us, for example, when sending a message through the Services. Some features of the Services may require you to directly provide us with certain information about yourself. You may elect not to provide this information, but doing so may prevent you from using or accessing these features. Information We Collect about Your Usage We may also automatically collect certain information about your interaction with the Services (\"Usage Data\"). To do this, we may use cookies, pixels and similar technologies (\"Cookies\"). Usage Data may include information about how you access and use our Site and your account, including device information, browser information, information about your network connection, your IP address and other information regarding your interaction with the Services. Information We Obtain from Third Parties Finally, we may obtain information about you from third parties, including from vendors and service providers who may collect information on our behalf, such as: Companies who support our Site and Services, such as Shopify. Our payment processors, who collect payment information (e.g., bank account, credit or debit card information, billing address) to process your payment in order to fulfill your orders and provide you with products or services you have requested, in order to perform our contract with you. When you visit our Site, open or click on emails we send you, or interact with our Services or advertisements, we, or third parties we work with, may automatically collect certain information using online tracking technologies such as pixels, web beacons, software developer kits, third-party libraries, and cookies. Any information we obtain from third parties will be treated in accordance with this Privacy Policy. Also see the section below, Third Party Websites and Links. How We Use Your Personal Information Providing Products and Services. We use your personal information to provide you with the Services in order to perform our contract with you, including to process your payments, fulfill your orders, to send notifications to you related to your account, purchases, returns, exchanges or other transactions, to create, maintain and otherwise manage your account, to arrange for shipping, facilitate any returns and exchanges and other features and functionalities related to your account. Marketing and Advertising. We may use your personal information for marketing and promotional purposes, such as to send marketing, advertising and promotional communications by email, text message or postal mail, and to show you advertisements for products or services. This may include using your personal information to better tailor the Services and advertising on our Site and other websites. If you are an EEA resident, the legal basis for these data processing activities is our legitimate interest in selling our products, according to Art. 6 (1) (f) GDPR. Security and Fraud Prevention. We use your personal information to detect, investigate or take action regarding possible fraudulent, illegal or malicious activity. If you choose to use the Services and register an account, you are responsible for keeping your account credentials safe. We highly recommend that you do not share your username, password, or other access details with anyone else. If you believe your account has been compromised, please contact us immediately. If you are an EEA resident, the legal basis for these data processing activities is our legitimate interest in keeping our website secure for you and other customers, according to Art. 6 (1) (f) GDPR. Communicating with You and Service Improvement. We use your personal information to provide you with customer support and improve our Services. This is in our legitimate interests in order to be responsive to you, to provide effective services to you, and to maintain our business relationship with you according to Art. 6 (1) (f) GDPR. Cookies Like many websites, we use Cookies on our Site. For specific information about the Cookies that we use related to powering our store with Shopify, see https://www.shopify.com/legal/cookies. We use Cookies to power and improve our Site and our Services (including to remember your actions and preferences), to run analytics and better understand user interaction with the Services (in our legitimate interests to administer, improve and optimize the Services). We may also permit third parties and services providers to use Cookies on our Site to better tailor the services, products and advertising on our Site and other websites. Most browsers automatically accept Cookies by default, but you can choose to set your browser to remove or reject Cookies through your browser controls. Please keep in mind that removing or blocking Cookies can negatively impact your user experience and may cause some of the Services, including certain features and general functionality, to work incorrectly or no longer be available. Additionally, blocking Cookies may not completely prevent how we share information with third parties such as our advertising partners. Our website also recognizes the Global Privacy Control (GPC) signal, which enables you to opt-out of certain uses or disclosures of your information. If you notify us of your preference through GPC, we will treat such signal as a valid request to opt out of sharing / targeted advertising for the associated browser or device, and, if we are able to associate the device sending the signal to a Shopify account, we will apply the opt out request to the account as well. To learn more about Global Privacy Control, you can visit https://globalprivacycontrol.org/. Other than the Global Privacy Control, we do not recognize other “Do Not Track” signals that may be sent from your web browser or device. How We Disclose Personal Information In certain circumstances, we may disclose your personal information to third parties for contract fulfillment purposes, legitimate purposes and other reasons subject to this Privacy Policy. Such circumstances may include: With vendors or other third parties who perform services on our behalf (e.g., IT management, payment processing, data analytics, customer support, cloud storage, fulfillment and shipping). With business and marketing partners to provide services and advertise to you. Our business and marketing partners will use your information in accordance with their own privacy notices. When you direct, request us or otherwise consent to our disclosure of certain information to third parties, such as to ship you products or through your use of social media widgets or login integrations, with your consent. With our affiliates or otherwise within our corporate group, in our legitimate interests to run a successful business. In connection with a business transaction such as a merger or bankruptcy, to comply with any applicable legal obligations (including to respond to subpoenas, search warrants and similar requests), to enforce any applicable terms of service, and to protect or defend the Services, our rights, and the rights of our users or others. We have in the past 12 months disclosed the following categories of personal information and sensitive personal information about users for the purposes set out above in \"How we Collect and Use your Personal Information\" and \"How we Disclose Personal Information\": Category Categories of Recipients Identifiers such as basic contact details and certain order and account information Personal information categories listed in the California Customer Records statute such as basic contact details and certain order and account information Commercial information such as order information, shopping information and customer support information Internet or other similar network activity, such as Usage Data Geolocation data such as locations determined by an IP address or other technical measures Vendors and third parties who perform services on our behalf (such as Internet service providers, payment processors, fulfillment partners, customer support partners and data analytics providers) Business and marketing partners Affiliates We do not use or disclose sensitive personal information without your consent or for the purposes of inferring characteristics about you. With your consent we share personal information for the purpose of engaging in advertising and marketing activities, as follows. We have “sold” and “shared” (as those terms are defined in applicable law) personal information over the preceding 12 months for the purpose of engaging in advertising and marketing activities, as follows. Category of Personal Information Categories of Recipients Identifiers such as name, e-mail address and phone number Business and marketing partners Commercial information such as records of products or services purchased Business and marketing partners Usage Data Business and marketing partners User Generated Content The Services may enable you to post product reviews and other user-generated content. If you choose to submit user generated content to any public area of the Services, this content will be public and accessible by anyone. We do not control who will have access to the information that you choose to make available to others, and cannot ensure that parties who have access to such information will respect your privacy or keep it secure. We are not responsible for the privacy or security of any information that you make publicly available, or for the accuracy, use or misuse of any information that you disclose or receive from third parties. Third Party Websites and Links Our Site may provide links to websites or other online platforms operated by third parties. If you follow links to sites not affiliated or controlled by us, you should review their privacy and security policies and other terms and conditions. We do not guarantee and are not responsible for the privacy or security of such sites, including the accuracy, completeness, or reliability of information found on these sites. Information you provide on public or semi-public venues, including information you share on third-party social networking platforms may also be viewable by other users of the Services and/or users of those third-party platforms without limitation as to its use by us or by a third party. Our inclusion of such links does not, by itself, imply any endorsement of the content on such platforms or of their owners or operators, except as disclosed on the Services. Children's Data The Services are not intended to be used by children, and we do not knowingly collect any personal information about children. If you are the parent or guardian of a child who has provided us with their personal information, you may contact us using the contact details set out below to request that it be deleted. As of the Effective Date of this Privacy Policy, we do not have actual knowledge that we “share” or “sell” (as those terms are defined in applicable law) personal information of individuals under 16 years of age. Security and Retention of Your Information Please be aware that no security measures are perfect or impenetrable, and we cannot guarantee “perfect security.” In addition, any information you send to us may not be secure while in transit. We recommend that you do not use insecure channels to communicate sensitive or confidential information to us. How long we retain your personal information depends on different factors, such as whether we need the information to maintain your account, to provide the Services, comply with legal obligations, resolve disputes or enforce other applicable contracts and policies. Your Rights Depending on where you live, you may have some or all of the rights listed below in relation to your personal information. However, these rights are not absolute, may apply only in certain circumstances and, in certain cases, we may decline your request as permitted by law. Right to Access / Know: You may have a right to request access to personal information that we hold about you, including details relating to the ways in which we use and share your information. Right to Delete: You may have a right to request that we delete personal information we maintain about you. Right to Correct: You may have a right to request that we correct inaccurate personal information we maintain about you. Right of Portability: You may have a right to receive a copy of the personal information we hold about you and to request that we transfer it to a third party, in certain circumstances and with certain exceptions. Right to Opt out of Sale or Sharing or Targeted Advertising: You may have a right to direct us not to \"sell\" or \"share\" your personal information or to opt out of the processing of your personal information for purposes considered to be \"targeted advertising\", as defined in applicable privacy laws. Please note that if you visit our Site with the Global Privacy Control opt-out preference signal enabled, depending on where you are, we will automatically treat this as a request to opt-out of the \"sale\" or \"sharing\" of information for the device and browser that you use to visit the Site. Restriction of Processing: You may have the right to ask us to stop or restrict our processing of personal information. Withdrawal of Consent: Where we rely on consent to process your personal information, you may have the right to withdraw this consent. Appeal: You may have a right to appeal our decision if we decline to process your request. You can do so by replying directly to our denial. Managing Communication Preferences: We may send you promotional emails, and you may opt out of receiving these at any time by using the unsubscribe option displayed in our emails to you. If you opt out, we may still send you non-promotional emails, such as those about your account or orders that you have made. You may exercise any of these rights where indicated on our Site or by contacting us using the contact details provided below. We will not discriminate against you for exercising any of these rights. We may need to collect information from you to verify your identity, such as your email address or account information, before providing a substantive response to the request. In accordance with applicable laws, you may designate an authorized agent to make requests on your behalf to exercise your rights. Before accepting such a request from an agent, we will require that the agent provide proof you have authorized them to act on your behalf, and we may need you to verify your identity directly with us. We will respond to your request in a timely manner as required under applicable law. Complaints If you have complaints about how we process your personal information, please contact us using the contact details provided below. If you are not satisfied with our response to your complaint, depending on where you live you may have the right to appeal our decision by contacting us using the contact details set out below, or lodge your complaint with your local data protection authority. For the EEA, you can find a list of the responsible data protection supervisory authorities here. International Users Please note that we may transfer, store and process your personal information outside the country you live in. Your personal information is also processed by staff and third party service providers and partners in these countries. If we transfer your personal information out of Europe, we will rely on recognized transfer mechanisms like the European Commission's Standard Contractual Clauses, or any equivalent contracts issued by the relevant competent authority of the UK, as relevant, unless the data transfer is to a country that has been determined to provide an adequate level of protection. Contact Should you have any questions about our privacy practices or this Privacy Policy, or if you would like to exercise any of the rights available to you, please call or email us at marketing@richelon.in or contact us at Lodha Supremus Wadala, 905, 9th Floor, Mumbai, MH, 400037, IN. For the purpose of applicable data protection laws and if not explicitly stated otherwise, we are the data controller of your personal information. Choosing a selection results in a full page refresh. Opens in a new window.",
+      "lastScraped": 1775482500589
+    }
+  }
+}
