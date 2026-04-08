@@ -5,7 +5,7 @@ window.ANHANCE_UI_THEME = {
   // --- CHATBOT INFO ---
   chatbotName: "richelon AI",
   chatbotSubtitle: "The best salon-focused skincare manufacturing brand.",
-  logoUrl: "/logo.avif",
+  logoUrl: "/Logo.avif",
   pageTitle: "Richelon AI Sales & Support Assistant",
 
   // --- STYLES ---
